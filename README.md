@@ -32,23 +32,23 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### EHR
 
-* [ERPNext](https://github.com/frappe/erpnext) ⭐ 41,731 | 🐛 1,789 | 🌐 Python | 📅 2026-11-29 - Modules that help manage patients, appointments, consultations, lab tests, and billing.
-* [Medplum](https://github.com/medplum/medplum) ⭐ 2,827 | 🐛 813 | 🌐 TypeScript | 📅 2026-11-29 - Developer platform that enables flexible and rapid development of healthcare apps.
-* [Open Hospital](https://github.com/informatici/openhospital) ⭐ 642 | 🐛 2 | 🌐 Makefile | 📅 2026-10-14 - Electronic Medical Record software for underprivileged rural hospitals.
-* [Marley](https://github.com/earthians/marley) ⭐ 565 | 🐛 74 | 🌐 Python | 📅 2026-11-29 - Health information system built on the Frappe framework.
-* [CARE](https://github.com/ohcnetwork/care) ⭐ 431 | 🐛 94 | 🌐 Python | 📅 2026-11-26 - Digital public good for hospital administration and decentralized patient care.
-* [Ottehr](https://github.com/masslight/ottehr) ⭐ 349 | 🐛 1,280 | 🌐 TypeScript | 📅 2026-11-29 - Modular, Production-Ready, Open-Source EHR
+* [ERPNext](https://github.com/frappe/erpnext) ⭐ 41,766 | 🐛 1,748 | 🌐 Python | 📅 2026-12-01 - Modules that help manage patients, appointments, consultations, lab tests, and billing.
+* [Medplum](https://github.com/medplum/medplum) ⭐ 2,831 | 🐛 818 | 🌐 TypeScript | 📅 2026-12-01 - Developer platform that enables flexible and rapid development of healthcare apps.
+* [Open Hospital](https://github.com/informatici/openhospital) ⭐ 642 | 🐛 3 | 🌐 Makefile | 📅 2026-10-14 - Electronic Medical Record software for underprivileged rural hospitals.
+* [Marley](https://github.com/earthians/marley) ⭐ 565 | 🐛 78 | 🌐 Python | 📅 2026-11-30 - Health information system built on the Frappe framework.
+* [CARE](https://github.com/ohcnetwork/care) ⭐ 431 | 🐛 95 | 🌐 Python | 📅 2026-11-26 - Digital public good for hospital administration and decentralized patient care.
+* [Ottehr](https://github.com/masslight/ottehr) ⭐ 349 | 🐛 1,278 | 🌐 TypeScript | 📅 2026-11-30 - Modular, Production-Ready, Open-Source EHR
 * [Odoo Medical](https://github.com/OCA/vertical-medical) ⭐ 299 | 🐛 5 | 📅 2026-09-28 - Universal Health and Hospital Information System.
-* [BHIMA](https://github.com/third-culture-software/bhima) ⭐ 235 | 🐛 412 | 🌐 JavaScript | 📅 2026-11-27 - Hospital information and accounting system for rural hospitals.
+* [BHIMA](https://github.com/third-culture-software/bhima) ⭐ 235 | 🐛 417 | 🌐 JavaScript | 📅 2026-12-01 - Hospital information and accounting system for rural hospitals.
 * [EHRServer](https://github.com/ppazos/cabolabs-ehrserver) ⭐ 207 | 🐛 166 | 🌐 Groovy | 📅 2023-03-13 - CaboLabs EHRServer.
-* [Beda EMR](https://github.com/beda-software/fhir-emr) ⭐ 134 | 🐛 153 | 🌐 TypeScript | 📅 2026-11-23 - EMR built natively on FHIR.
-* [ICTHospital](https://github.com/ictinnovations/ICTHospital) ⭐ 128 | 🐛 0 | 🌐 CSS | 📅 2026-11-27 - Hospital management software with built-in unified communications, built on Laravel.
-* [HasteHealth](https://github.com/HasteHealth/HasteHealth) ⭐ 89 | 🐛 124 | 🌐 Rust | 📅 2026-11-29 - Scalable FHIR server and clinical data repository.
-* [FerroEHR](https://github.com/FerroHEALTH/FerroEHR) ⭐ 66 | 🐛 84 | 🌐 Rust | 📅 2026-11-29 - openEHR Clinical Data Repository written in Rust, with ITS-REST and AQL support on PostgreSQL.
+* [Beda EMR](https://github.com/beda-software/fhir-emr) ⭐ 134 | 🐛 153 | 🌐 TypeScript | 📅 2026-12-01 - EMR built natively on FHIR.
+* [ICTHospital](https://github.com/ictinnovations/ICTHospital) ⭐ 129 | 🐛 0 | 🌐 CSS | 📅 2026-11-27 - Hospital management software with built-in unified communications, built on Laravel.
+* [HasteHealth](https://github.com/HasteHealth/HasteHealth) ⭐ 89 | 🐛 126 | 🌐 Rust | 📅 2026-11-29 - Scalable FHIR server and clinical data repository.
+* [FerroEHR](https://github.com/FerroHEALTH/FerroEHR) ⭐ 67 | 🐛 89 | 🌐 Rust | 📅 2026-12-01 - openEHR Clinical Data Repository written in Rust, with ITS-REST and AQL support on PostgreSQL.
 * [openMAXIMS](https://github.com/IMS-MAXIMS/openMAXIMS) ⭐ 64 | 🐛 25 | 🌐 Java | 📅 2020-07-31 - Full Patient Administration System designed for the NHS.
 * [Akello](https://github.com/akello-io/akello) ⭐ 42 | 🐛 2 | 🌐 TypeScript | 📅 2026-08-16 - Integrated Mental Health Infrastructure
 * [OpenClinic](https://github.com/jact/openclinic) ⭐ 39 | 🐛 0 | 🌐 PHP | 📅 2019-10-01 - Medical Records System.
-* [GitEHR](https://github.com/gitehr/gitehr) ⭐ 6 | 🐛 7 | 🌐 Rust | 📅 2026-11-29 - Patient-owned, self-hostable EHR stored as plain-text files in a Git repository. Append-only journal, immutable documents, offline-first, no database.
+* [GitEHR](https://github.com/gitehr/gitehr) ⭐ 6 | 🐛 7 | 🌐 Rust | 📅 2026-12-01 - Patient-owned, self-hostable EHR stored as plain-text files in a Git repository. Append-only journal, immutable documents, offline-first, no database.
 * [Bahmni](https://www.bahmni.org) - Electronic Medical Record and hospital system.
 * [Cottage Med](https://cottagemed.org/p/26/Download-Cottage-Med) - Electronic Medical Record software designed by physicians.
 * [EHRBase](https://ehrbase.org) OpenEHR Clinical Data Repository.
@@ -67,7 +67,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Scribe
 
-* [OpenScribe](https://github.com/sammargolis/OpenScribe) ⭐ 240 | 🐛 8 | 🌐 TypeScript | 📅 2026-10-29 - Open source, local-first medical scribe platform for recording clinical encounters, transcribing audio, and generating structured draft clinical notes.
+* [OpenScribe](https://github.com/sammargolis/OpenScribe) ⭐ 241 | 🐛 8 | 🌐 TypeScript | 📅 2026-10-29 - Open source, local-first medical scribe platform for recording clinical encounters, transcribing audio, and generating structured draft clinical notes.
 * [Phlox](https://github.com/bloodworks-io/phlox) ⭐ 114 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-23 - Open source (MIT), self-hosted AI medical scribe with realtime note drafting, RAG, and MCP-extensible agents; runs as a desktop app or Docker image.
 
 ### Specifications
@@ -87,28 +87,28 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Imaging
 
-* [OHIF](https://github.com/OHIF/Viewers) ⭐ 4,426 | 🐛 583 | 🌐 TypeScript | 📅 2026-11-28 - OHIF zero-footprint DICOM viewer and oncology specific Lesion Tracker.
-* [QuPath](https://github.com/qupath/qupath) ⭐ 1,478 | 🐛 36 | 🌐 Java | 📅 2026-11-27 - Bioimage analysis and whole slide image analysis for digital pathology.
-* [Weasis](https://github.com/nroduit/Weasis) ⭐ 1,466 | 🐛 39 | 🌐 Java | 📅 2026-11-28 - Standalone and web-based DICOM viewer.
-* [dcm2niix](https://github.com/rordenlab/dcm2niix) ⭐ 1,212 | 🐛 2 | 🌐 C++ | 📅 2026-11-20 - DICOM to NIfTI converter.
-* [Cornerstone3D](https://github.com/cornerstonejs/cornerstone3D) ⭐ 1,175 | 🐛 667 | 🌐 TypeScript | 📅 2026-11-28 - JavaScript libraries for building web-based medical imaging platforms.
-* [MONAI Label](https://github.com/Project-MONAI/MONAILabel) ⭐ 920 | 🐛 173 | 🌐 Python | 📅 2026-11-25 - AI-assisted image labeling tool that works with 3D Slicer and OHIF.
-* [Horos](https://github.com/horosproject/horos) ⭐ 651 | 🐛 562 | 🌐 C++ | 📅 2026-02-09 - Medical image viewer.
-* [MedPy](https://github.com/loli/medpy) ⭐ 623 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-11-14 - Python library for medical image processing, supporting DICOM and NIfTI formats with tools for segmentation, filtering, and feature extraction.
+* [OHIF](https://github.com/OHIF/Viewers) ⭐ 4,429 | 🐛 581 | 🌐 TypeScript | 📅 2026-12-01 - OHIF zero-footprint DICOM viewer and oncology specific Lesion Tracker.
+* [QuPath](https://github.com/qupath/qupath) ⭐ 1,480 | 🐛 36 | 🌐 Java | 📅 2026-11-27 - Bioimage analysis and whole slide image analysis for digital pathology.
+* [Weasis](https://github.com/nroduit/Weasis) ⭐ 1,470 | 🐛 42 | 🌐 Java | 📅 2026-12-01 - Standalone and web-based DICOM viewer.
+* [dcm2niix](https://github.com/rordenlab/dcm2niix) ⭐ 1,212 | 🐛 3 | 🌐 C++ | 📅 2026-11-20 - DICOM to NIfTI converter.
+* [Cornerstone3D](https://github.com/cornerstonejs/cornerstone3D) ⭐ 1,175 | 🐛 667 | 🌐 TypeScript | 📅 2026-12-01 - JavaScript libraries for building web-based medical imaging platforms.
+* [MONAI Label](https://github.com/Project-MONAI/MONAILabel) ⭐ 919 | 🐛 173 | 🌐 Python | 📅 2026-11-25 - AI-assisted image labeling tool that works with 3D Slicer and OHIF.
+* [Horos](https://github.com/horosproject/horos) ⭐ 653 | 🐛 562 | 🌐 C++ | 📅 2026-02-09 - Medical image viewer.
+* [MedPy](https://github.com/loli/medpy) ⭐ 624 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-11-14 - Python library for medical image processing, supporting DICOM and NIfTI formats with tools for segmentation, filtering, and feature extraction.
 * [Papaya](https://github.com/rii-mango/Papaya) ⭐ 583 | 🐛 48 | 🌐 JavaScript | 📅 2024-06-10 - Pure JavaScript medical research image viewer.
 * [Dicoogle](https://github.com/dicoogle/dicoogle) ⭐ 538 | 🐛 60 | 🌐 Java | 📅 2026-11-27 - Dicoogle is an extensible, platform-independent and open-source PACS
 * [OpenSlide](https://github.com/openslide/openslide) ⭐ 525 | 🐛 107 | 🌐 C | 📅 2026-11-02 - is a C library for reading whole slide image files.
 * [DICOM Server](https://github.com/microsoft/dicom-server) ⭐ 518 | 🐛 19 | 🌐 C# | 📅 2026-11-18 - OSS Implementation of DICOMweb standard.
 * [Viv](https://github.com/hms-dbmi/viv) ⭐ 374 | 🐛 75 | 🌐 JavaScript | 📅 2026-10-21 - multiscale visualization of high-resolution multiplexed bioimaging data on the web.
-* [PyMedPhys](https://github.com/pymedphys/pymedphys) ⭐ 373 | 🐛 241 | 🌐 Python | 📅 2026-11-29 - Community library for medical physics.
-* [Kaapana](https://github.com/kaapana/kaapana) ⭐ 280 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - Open source toolkit for state of the art platform provisioning in the field of medical data analysis.
-* [highdicom](https://github.com/ImagingDataCommons/highdicom) ⭐ 246 | 🐛 30 | 🌐 Python | 📅 2026-11-29 - High-level DICOM abstractions for Python, including segmentations, structured reports and annotations.
+* [PyMedPhys](https://github.com/pymedphys/pymedphys) ⭐ 373 | 🐛 242 | 🌐 Python | 📅 2026-11-30 - Community library for medical physics.
+* [Kaapana](https://github.com/kaapana/kaapana) ⭐ 280 | 🐛 1 | 🌐 Python | 📅 2026-11-30 - Open source toolkit for state of the art platform provisioning in the field of medical data analysis.
+* [highdicom](https://github.com/ImagingDataCommons/highdicom) ⭐ 246 | 🐛 32 | 🌐 Python | 📅 2026-11-30 - High-level DICOM abstractions for Python, including segmentations, structured reports and annotations.
 * [DICOMcloud](https://github.com/DICOMcloud/DICOMcloud) ⭐ 235 | 🐛 30 | 🌐 C# | 📅 2023-12-15 - A standalone DICOMweb server with RESTful implementation of the DICOMweb/WADO services.
 * [Omero](https://github.com/ome/openmicroscopy) ⭐ 222 | 🐛 22 | 🌐 Java | 📅 2026-10-27 - open source client/server system written in Java for visualizing, managing, and annotating microscope images and metadata
-* [Drishti](https://github.com/nci/drishti/wiki) ⭐ 206 | 🐛 71 | 🌐 C++ | 📅 2026-11-27 - Tomography and electron-microscopy data visualizer for both scientists and lay people.
+* [Drishti](https://github.com/nci/drishti/wiki) ⭐ 207 | 🐛 71 | 🌐 C++ | 📅 2026-11-27 - Tomography and electron-microscopy data visualizer for both scientists and lay people.
 * [Slim](https://github.com/ImagingDataCommons/slim) ⭐ 174 | 🐛 75 | 🌐 TypeScript | 📅 2026-11-26 - Interoperable web viewer and annotation tool for computational pathology.
-* [mercure](https://github.com/mercure-imaging/mercure) ⭐ 106 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-25 - DICOM orchestrator for routing and processing imaging studies.
-* [SlicerDMRI](https://github.com/SlicerDMRI/SlicerDMRI) ⭐ 87 | 🐛 69 | 🌐 C++ | 📅 2026-04-11 - Extension for 3D Slicer focused on diffusion MRI analysis and visualization, supporting neuroscience research.
+* [mercure](https://github.com/mercure-imaging/mercure) ⭐ 106 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-30 - DICOM orchestrator for routing and processing imaging studies.
+* [SlicerDMRI](https://github.com/SlicerDMRI/SlicerDMRI) ⭐ 86 | 🐛 69 | 🌐 C++ | 📅 2026-04-11 - Extension for 3D Slicer focused on diffusion MRI analysis and visualization, supporting neuroscience research.
 * [3D Slicer](https://www.slicer.org) - Cross-platform application for analyzing, visualizing and understanding medical image data.
 * [dcm4che](https://www.dcm4che.org/) - Clinical Image and Object Management.
 * [DICOM Web Viewer](https://ivmartel.github.io/dwv/) - JavaScript/HTML5-based DICOM viewer with standard tools and a focus on supporting various screen sizes.
@@ -124,7 +124,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Dental
 
-* [DentalPin](https://github.com/martinezsalmeron/dentalpin) ⭐ 137 | 🐛 94 | 🌐 Python | 📅 2026-11-29 - Dental practice management with an AI agent that runs real operations.
+* [DentalPin](https://github.com/martinezsalmeron/dentalpin) ⭐ 139 | 🐛 96 | 🌐 Python | 📅 2026-11-30 - Dental practice management with an AI agent that runs real operations.
 * [Open Dental](https://www.opendental.com) - Dental Practice Management Software.
 * [OpenMolar](https://openmolar.com/) - Dental Practice Management Software.
 
@@ -136,25 +136,25 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Frameworks
 
-* [ResearchKit](https://github.com/ResearchKit/ResearchKit) ⭐ 5,759 | 🐛 156 | 🌐 Objective-C | 📅 2026-09-23 - Software framework that makes it easy to create apps for medical research or for other research projects.
-* [CareKit](https://github.com/carekit-apple/CareKit/) ⭐ 2,531 | 🐛 98 | 🌐 Swift | 📅 2026-04-03 - Open source software framework for creating apps that help people better understand and manage their health.
-* [FHIR Server for Azure](https://github.com/Microsoft/fhir-server) ⭐ 1,398 | 🐛 150 | 🌐 TSQL | 📅 2026-11-27 - A .NET Core implementation of the FHIR standard.
-* [HAPI FHIR JPA Server Starter](https://github.com/hapifhir/hapi-fhir-jpaserver-starter) ⭐ 549 | 🐛 61 | 🌐 Java | 📅 2026-11-27 - Ready-to-deploy FHIR server built on HAPI FHIR.
+* [ResearchKit](https://github.com/ResearchKit/ResearchKit) ⭐ 5,760 | 🐛 156 | 🌐 Objective-C | 📅 2026-09-23 - Software framework that makes it easy to create apps for medical research or for other research projects.
+* [CareKit](https://github.com/carekit-apple/CareKit/) ⭐ 2,532 | 🐛 98 | 🌐 Swift | 📅 2026-04-03 - Open source software framework for creating apps that help people better understand and manage their health.
+* [FHIR Server for Azure](https://github.com/Microsoft/fhir-server) ⭐ 1,398 | 🐛 143 | 🌐 TSQL | 📅 2026-12-01 - A .NET Core implementation of the FHIR standard.
+* [HAPI FHIR JPA Server Starter](https://github.com/hapifhir/hapi-fhir-jpaserver-starter) ⭐ 550 | 🐛 62 | 🌐 Java | 📅 2026-11-27 - Ready-to-deploy FHIR server built on HAPI FHIR.
 * [LinuxForHealth FHIR Server](https://github.com/LinuxForHealth/FHIR) ⭐ 378 | 🐛 370 | 🌐 Java | 📅 2024-04-18 - Modular Java implementation of version 4 of the HL7 FHIR specification.
-* [Clinical Quality Language](https://github.com/cqframework/clinical_quality_language) ⭐ 340 | 🐛 318 | 🌐 Kotlin | 📅 2026-11-29 - Clinical Quality Language is a HL7 standard for the expression of clinical knowledge.
+* [Clinical Quality Language](https://github.com/cqframework/clinical_quality_language) ⭐ 340 | 🐛 319 | 🌐 Kotlin | 📅 2026-11-29 - Clinical Quality Language is a HL7 standard for the expression of clinical knowledge.
 * [FHIR Works on AWS](https://github.com/awslabs/fhir-works-on-aws-deployment) ⚠️ Archived - FHIR Works on AWS deployment.
 * [Opal](https://github.com/openhealthcare/opal) ⭐ 288 | 🐛 104 | 🌐 JavaScript | 📅 2023-11-05 - Framework for building clinical applications.
-* [Spark](https://github.com/FirelyTeam/spark) ⭐ 285 | 🐛 33 | 🌐 C# | 📅 2026-11-27 - Public domain FHIR server developed in C#.
+* [Spark](https://github.com/FirelyTeam/spark) ⭐ 285 | 🐛 34 | 🌐 C# | 📅 2026-12-01 - Public domain FHIR server developed in C#.
 * [Spezi](https://github.com/StanfordSpezi/Spezi) ⭐ 261 | 🐛 6 | 🌐 Swift | 📅 2026-11-22 - Stanford framework for building interoperable digital health apps on Apple platforms.
-* [Blaze](https://github.com/samply/blaze) ⭐ 234 | 🐛 248 | 🌐 Clojure | 📅 2026-11-29 - A FHIR Store with internal, fast CQL Evaluation Engine
-* [Sushi](https://github.com/FHIR/sushi) ⭐ 192 | 🐛 121 | 🌐 TypeScript | 📅 2026-11-22 - a reference implementation command-line interpreter/compiler for FHIR
+* [Blaze](https://github.com/samply/blaze) ⭐ 234 | 🐛 248 | 🌐 Clojure | 📅 2026-11-30 - A FHIR Store with internal, fast CQL Evaluation Engine
+* [Sushi](https://github.com/FHIR/sushi) ⭐ 192 | 🐛 122 | 🌐 TypeScript | 📅 2026-11-22 - a reference implementation command-line interpreter/compiler for FHIR
 * [Swift-SMART](https://github.com/smart-on-fhir/Swift-SMART) ⭐ 141 | 🐛 17 | 🌐 Swift | 📅 2021-03-18 - Swift SMART on FHIR framework for iOS and OS X.
 * [API Server](https://github.com/smart-on-fhir/api-server) ⭐ 114 | 🐛 6 | 🌐 Groovy | 📅 2017-10-17 - FHIR Server to support patient- and clinician-facing apps.
 * [Intervention Engine FHIR Server](https://github.com/intervention-engine/fhir) ⭐ 113 | 🐛 12 | 🌐 Go | 📅 2021-05-11 - Generic FHIR server implementation in GoLang.
 * [CyclOps](https://github.com/VectorInstitute/cyclops) ⚠️ Archived - Framework for healthcare ML implementation.
 * [Medblocks UI](https://github.com/medblocks/medblocks-ui) ⭐ 76 | 🐛 11 | 🌐 TypeScript | 📅 2025-05-29 - Web Components for rapid development of openEHR and FHIR systems.
 * [FHIR Proxy](https://github.com/microsoft/fhir-proxy) ⚠️ Archived - secure application that acts as an intermediary in the transfer of FHIR data to and from Azure API.
-* [Helios FHIR Server](https://github.com/HeliosSoftware/hfs) ⭐ 64 | 🐛 375 | 🌐 Rust | 📅 2026-11-29 - FHIR server written in Rust, optimized for clinical analytics workloads.
+* [Helios FHIR Server](https://github.com/HeliosSoftware/hfs) ⭐ 65 | 🐛 498 | 🌐 Rust | 📅 2026-12-01 - FHIR server written in Rust, optimized for clinical analytics workloads.
 * [CHT](https://communityhealthtoolkit.org/) - Community Health Toolkit - set of Open Source tools that support community healthcare
 * [Clinical Meteor project](https://github.com/clinical-meteor) - Meteor for FDA, HIPAA, and HL7 compliant applications.
 * [FHIRBase](https://fhirbase.github.io) - Storage based on the FHIR Standard.
@@ -162,30 +162,30 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Libraries
 
-* [HAPI FHIR](https://github.com/hapifhir/hapi-fhir) ⭐ 2,458 | 🐛 1,748 | 🌐 Java | 📅 2026-11-29 - Java API for HL7 FHIR Clients and Servers.
-* [Pydicom](https://github.com/pydicom/pydicom) ⭐ 2,243 | 🐛 40 | 🌐 Python | 📅 2026-11-24 - Pure Python package for working with DICOM files, enabling reading, writing, and manipulation of medical imaging data.
+* [HAPI FHIR](https://github.com/hapifhir/hapi-fhir) ⭐ 2,460 | 🐛 1,748 | 🌐 Java | 📅 2026-12-01 - Java API for HL7 FHIR Clients and Servers.
+* [Pydicom](https://github.com/pydicom/pydicom) ⭐ 2,242 | 🐛 40 | 🌐 Python | 📅 2026-11-24 - Pure Python package for working with DICOM files, enabling reading, writing, and manipulation of medical imaging data.
 * [TorchXRayVision](https://github.com/mlmed/torchxrayvision) ⭐ 1,221 | 🐛 35 | 🌐 Jupyter Notebook | 📅 2026-10-18 - A library for chest X-ray datasets and models. Including pre-trained models.
-* [Fellow Oak DICOM](https://github.com/fo-dicom/fo-dicom) ⭐ 1,219 | 🐛 85 | 🌐 C# | 📅 2026-11-29 - DICOM for .NET, .NET Core, Universal Windows, Android, iOS, Mono, and Unity.
+* [Fellow Oak DICOM](https://github.com/fo-dicom/fo-dicom) ⭐ 1,219 | 🐛 71 | 🌐 C# | 📅 2026-11-30 - DICOM for .NET, .NET Core, Universal Windows, Android, iOS, Mono, and Unity.
 * [dicom](https://github.com/suyashkumar/dicom) ⭐ 1,099 | 🐛 140 | 🌐 Go | 📅 2026-06-21 - High Performance DICOM Medical Image Parser in GoLang.
-* [FHIR protocol buffers](https://github.com/google/fhir) ⭐ 965 | 🐛 33 | 🌐 C++ | 📅 2026-11-18 - A Google implementation of protocol buffers for FHIR.
-* [FHIR .NET API](https://github.com/FirelyTeam/firely-net-sdk) ⭐ 941 | 🐛 143 | 🌐 C# | 📅 2026-11-27 - The official .NET API for HL7 FHIR.
+* [FHIR protocol buffers](https://github.com/google/fhir) ⭐ 966 | 🐛 33 | 🌐 C++ | 📅 2026-11-18 - A Google implementation of protocol buffers for FHIR.
+* [FHIR .NET API](https://github.com/FirelyTeam/firely-net-sdk) ⭐ 941 | 🐛 151 | 🌐 C# | 📅 2026-11-30 - The official .NET API for HL7 FHIR.
 * [Metriport](https://github.com/metriport/metriport) ⭐ 802 | 🐛 77 | 🌐 TypeScript | 📅 2026-08-28 - Open-source universal API for healthcare data.
 * [Python SMART on FHIR client](https://github.com/smart-on-fhir/client-py) ⭐ 698 | 🐛 30 | 🌐 Python | 📅 2026-09-24 - Flexible Python client for FHIR servers supporting the SMART on FHIR protocol.
 * [Android FHIR SDK](https://github.com/google/android-fhir) ⭐ 611 | 🐛 351 | 🌐 Kotlin | 📅 2026-03-25 - The Android FHIR SDK
 * [dicom-rs](https://github.com/Enet4/dicom-rs) ⭐ 580 | 🐛 69 | 🌐 Rust | 📅 2026-11-19 - Rust implementation of the DICOM standard.
-* [pynetdicom](https://github.com/pydicom/pynetdicom) ⭐ 580 | 🐛 21 | 🌐 Python | 📅 2026-11-24 - A Python implementation of the DICOM networking protocol.
+* [pynetdicom](https://github.com/pydicom/pynetdicom) ⭐ 580 | 🐛 20 | 🌐 Python | 📅 2026-11-30 - A Python implementation of the DICOM networking protocol.
 * [Datamol](https://github.com/datamol-io/datamol) ⭐ 560 | 🐛 3 | 🌐 Python | 📅 2026-11-20 - Molecular Manipulation Made Easy. A light Python wrapper build on top of RDKit.
-* [fhir.resources](https://github.com/nazrulworld/fhir.resources) ⭐ 544 | 🐛 59 | 🌐 Python | 📅 2026-11-29 - Pydantic-based FHIR resource models for Python.
+* [fhir.resources](https://github.com/nazrulworld/fhir.resources) ⭐ 544 | 🐛 59 | 🌐 Python | 📅 2026-11-30 - Pydantic-based FHIR resource models for Python.
 * [fhir.js](https://github.com/FHIR/fhir.js) ⚠️ Archived - JavaScript client for FHIR.
 * [Asymmetrik FHIR API Server](https://github.com/bluehalo/node-fhir-server-core) ⭐ 416 | 🐛 33 | 🌐 JavaScript | 📅 2026-02-15 - A secure REST implementation for the HL7 FHIR Specification.
-* [ehrapy](https://github.com/theislab/ehrapy/) ⭐ 375 | 🐛 9 | 🌐 Python | 📅 2026-11-29 - Electronic Health Record analysis in Python.
-* [dcmjs](https://github.com/dcmjs-org/dcmjs) ⭐ 359 | 🐛 107 | 🌐 JavaScript | 📅 2026-11-28 - JavaScript implementation of DICOM manipulation.
-* [SMART on FHIR JavaScript client](https://github.com/smart-on-fhir/client-js) ⭐ 357 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-17 - JavaScript client for SMART on FHIR apps.
-* [Python HL7](https://github.com/johnpaulett/python-hl7) ⭐ 318 | 🐛 18 | 🌐 Python | 📅 2025-06-09 - Simple library for parsing messages of HL7 version 2.x into Python objects.
+* [ehrapy](https://github.com/theislab/ehrapy/) ⭐ 375 | 🐛 7 | 🌐 Python | 📅 2026-11-30 - Electronic Health Record analysis in Python.
+* [dcmjs](https://github.com/dcmjs-org/dcmjs) ⭐ 359 | 🐛 114 | 🌐 JavaScript | 📅 2026-11-30 - JavaScript implementation of DICOM manipulation.
+* [SMART on FHIR JavaScript client](https://github.com/smart-on-fhir/client-js) ⭐ 357 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-17 - JavaScript client for SMART on FHIR apps.
+* [Python HL7](https://github.com/johnpaulett/python-hl7) ⭐ 318 | 🐛 19 | 🌐 Python | 📅 2026-11-30 - Simple library for parsing messages of HL7 version 2.x into Python objects.
 * [nHapi](https://github.com/nHapiNET/nHapi) ⭐ 312 | 🐛 32 | 🌐 C# | 📅 2026-11-25 - .NET port of the HAPI HL7 v2 library.
 * [Hermes](https://github.com/wardle/hermes) ⭐ 241 | 🐛 0 | 🌐 Clojure | 📅 2026-09-01 - a SNOMED CT terminology server.
 * [HealthChain](https://github.com/healthchainai/HealthChain) ⭐ 232 | 🐛 11 | 🌐 Python | 📅 2026-11-27 - Python SDK for building healthcare AI applications with FHIR tools and real-time EHR connectivity.
-* [fhir-py](https://github.com/beda-software/fhir-py) ⭐ 217 | 🐛 46 | 🌐 Python | 📅 2026-11-21 - Async and sync FHIR client for Python.
+* [fhir-py](https://github.com/beda-software/fhir-py) ⭐ 216 | 🐛 46 | 🌐 Python | 📅 2026-11-21 - Async and sync FHIR client for Python.
 * [FHIRModels](https://github.com/apple/FHIRModels) ⭐ 210 | 🐛 7 | 🌐 Swift | 📅 2026-10-30 - FHIRModels is a Swift library for FHIR resource data models.
 * [Evil-DICOM](https://github.com/rexcardan/Evil-DICOM) ⭐ 193 | 🐛 27 | 🌐 C# | 📅 2024-08-20 - C# DICOM Library.
 * [FHIRKit Client](https://github.com/Vermonster/fhir-kit-client) ⭐ 189 | 🐛 9 | 🌐 TypeScript | 📅 2026-10-22 - Node FHIR client library.
@@ -194,14 +194,14 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 * [php-fhir](https://github.com/dcarbone/php-fhir) ⭐ 152 | 🐛 1 | 🌐 PHP | 📅 2026-11-22 - Tools for creating PHP classes from the HL7 FHIR Specification.
 * [Python 835 Parser](https://github.com/keironstoddart/edi-835-parser) ⭐ 113 | 🐛 20 | 🌐 Python | 📅 2024-06-03 - A simple-to-use Python interface to EDI 835 Health Care Claim Payment and Remittance Advice files.
 * [Ruby HL7](https://github.com/segfault/ruby-hl7) ⭐ 96 | 🐛 1 | 🌐 Ruby | 📅 2013-07-12 - Ruby HL7 library.
-* [Archie](https://github.com/openehr/archie) ⭐ 69 | 🐛 78 | 🌐 Java | 📅 2026-11-27 - OpenEHR Library written in Java.
+* [Archie](https://github.com/openehr/archie) ⭐ 69 | 🐛 79 | 🌐 Java | 📅 2026-11-30 - OpenEHR Library written in Java.
 * [Graphir](https://github.com/microsoft/graphir) ⚠️ Archived - GraphQL interface over FHIR API
 * [Node HL7](https://github.com/MatthewVita/node-hl7-complete) ⭐ 59 | 🐛 4 | 🌐 JavaScript | 📅 2021-09-11 - Node module that is bridged with the Java Hapi HL7 library.
 * [Node-hl7-parser](https://github.com/RedoxEngine/redox-hl7-v2) ⭐ 53 | 🐛 4 | 🌐 JavaScript | 📅 2025-08-20 - Open source version of Redox's HL7 v2 to schema-fied JSON parser.
-* [sct](https://github.com/pacharanero/sct) ⭐ 33 | 🐛 22 | 🌐 Rust | 📅 2026-11-27 - File-based SNOMED-CT toolset built in Rust.
+* [sct](https://github.com/pacharanero/sct) ⭐ 33 | 🐛 22 | 🌐 Rust | 📅 2026-11-30 - File-based SNOMED-CT toolset built in Rust.
 * [Hearth](https://github.com/jembi/hearth) ⭐ 26 | 🐛 27 | 🌐 JavaScript | 📅 2022-12-22 - A fast FHIR-compliant server focused on longitudinal data stores.
 * [Rust FHIR](https://github.com/itsbalamurali/rust-fhir) ⭐ 17 | 🐛 13 | 🌐 Starlark | 📅 2026-11-16 - Rust SDK for HL7 FHIR
-* [nhs-number](https://github.com/uk-fci/nhs-number) ⭐ 14 | 🐛 9 | 🌐 Python | 📅 2026-11-14 - Python package to provide utilities for NHS Numbers, including validity checks, normalisation, and generation.
+* [nhs-number](https://github.com/uk-fci/nhs-number) ⭐ 14 | 🐛 10 | 🌐 Python | 📅 2026-11-30 - Python package to provide utilities for NHS Numbers, including validity checks, normalisation, and generation.
 * [nhs-number](https://github.com/wardle/nhs-number) ⭐ 6 | 🐛 0 | 🌐 Clojure | 📅 2024-02-27 - A Clojure/Script library providing validation, formatting and generation of UK NHS Numbers
 * [Health data standards](https://github.com/projectcypress/health-data-standards) ⚠️ Archived - Ruby library for generating and consuming various healthcare related formats. These include HITSP C32, QRDA Category I, and QRDA Category III.
 * [DCMTK](https://dicom.offis.de/dcmtk.php.en) - DICOM Toolkit.
@@ -210,24 +210,24 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Applications
 
-* [MedTimer](https://github.com/Futsch1/medTimer) ⭐ 672 | 🐛 99 | 🌐 Kotlin | 📅 2026-11-29 - Medication reminder and tracking app for Android.
-* [CommCare HQ](https://github.com/dimagi/commcare-hq) ⭐ 527 | 🐛 80 | 🌐 Python | 📅 2026-11-27 - Server for CommCare, a mobile data collection platform for frontline health workers.
-* [SORMAS](https://github.com/SORMAS-Foundation/SORMAS-Project) ⭐ 333 | 🐛 528 | 🌐 Java | 📅 2026-11-27 - Surveillance, outbreak response management and analysis system.
+* [MedTimer](https://github.com/Futsch1/medTimer) ⭐ 673 | 🐛 100 | 🌐 Kotlin | 📅 2026-12-01 - Medication reminder and tracking app for Android.
+* [CommCare HQ](https://github.com/dimagi/commcare-hq) ⭐ 527 | 🐛 80 | 🌐 Python | 📅 2026-11-30 - Server for CommCare, a mobile data collection platform for frontline health workers.
+* [SORMAS](https://github.com/SORMAS-Foundation/SORMAS-Project) ⭐ 333 | 🐛 511 | 🌐 Java | 📅 2026-12-01 - Surveillance, outbreak response management and analysis system.
 * [SMART Pediatric Growth Chart](https://github.com/smart-on-fhir/growth-chart-app) ⚠️ Archived - Pediatric growth charts.
 * [OpenSRP FHIR Core](https://github.com/opensrp/fhircore) ⭐ 70 | 🐛 217 | 🌐 Kotlin | 📅 2026-11-27 - Offline-capable Android app for community health workers, built on the Android FHIR SDK.
-* [AirwayLab](https://github.com/airwaylab-app/airwaylab) ⭐ 48 | 🐛 6 | 🌐 TypeScript | 📅 2026-08-13 - Browser-based airway analysis dashboard for PAP therapy users with flow limitation scoring, breathing pattern analysis, and oximetry metrics.
+* [AirwayLab](https://github.com/airwaylab-app/airwaylab) ⭐ 49 | 🐛 6 | 🌐 TypeScript | 📅 2026-08-13 - Browser-based airway analysis dashboard for PAP therapy users with flow limitation scoring, breathing pattern analysis, and oximetry metrics.
 * [Intervention Engine](https://github.com/intervention-engine/ie) ⭐ 35 | 🐛 2 | 🌐 Go | 📅 2017-09-28 - Provides a web-application for data-driven team huddles.
 * [RCPCH Digital Growth Charts](https://growth.rcpch.ac.uk) - Open source Digital Growth Charts platform with API, CLI, Python package, React chart components.
 * [Simple](https://github.com/simpledotorg/) - For clinicians to track patients with high blood pressure.
 
 ### PHR
 
-* [OpenHealth](https://github.com/OpenHealthForAll/open-health) ⭐ 3,986 | 🐛 58 | 🌐 TypeScript | 📅 2026-01-06 - Privacy-first AI health assistant that interprets personal health data (blood tests, checkups, family history, symptoms) with local LLM support via Ollama.
-* [Nightscout](https://github.com/nightscout/cgm-remote-monitor) ⭐ 2,867 | 🐛 110 | 🌐 JavaScript | 📅 2026-11-29 - Web monitor for continuous glucose monitor data.
-* [xDrip+](https://github.com/NightscoutFoundation/xDrip) ⭐ 1,828 | 🐛 133 | 🌐 Java | 📅 2026-11-25 - Android app for collecting and displaying continuous glucose monitor data.
-* [Loop](https://github.com/LoopKit/Loop) ⭐ 1,762 | 🐛 132 | 🌐 Swift | 📅 2026-11-28 - Automated insulin delivery app for iOS.
-* [AndroidAPS](https://github.com/nightscout/AndroidAPS) ⭐ 1,266 | 🐛 260 | 🌐 Kotlin | 📅 2026-11-29 - Open source automated insulin delivery system for Android.
-* [Trio](https://github.com/nightscout/Trio) ⭐ 437 | 🐛 108 | 🌐 Swift | 📅 2026-11-29 - Automated insulin delivery system for iOS based on the OpenAPS algorithm.
+* [OpenHealth](https://github.com/OpenHealthForAll/open-health) ⭐ 3,985 | 🐛 58 | 🌐 TypeScript | 📅 2026-01-06 - Privacy-first AI health assistant that interprets personal health data (blood tests, checkups, family history, symptoms) with local LLM support via Ollama.
+* [Nightscout](https://github.com/nightscout/cgm-remote-monitor) ⭐ 2,867 | 🐛 111 | 🌐 JavaScript | 📅 2026-11-29 - Web monitor for continuous glucose monitor data.
+* [xDrip+](https://github.com/NightscoutFoundation/xDrip) ⭐ 1,828 | 🐛 135 | 🌐 Java | 📅 2026-11-30 - Android app for collecting and displaying continuous glucose monitor data.
+* [Loop](https://github.com/LoopKit/Loop) ⭐ 1,763 | 🐛 129 | 🌐 Swift | 📅 2026-12-01 - Automated insulin delivery app for iOS.
+* [AndroidAPS](https://github.com/nightscout/AndroidAPS) ⭐ 1,268 | 🐛 261 | 🌐 Kotlin | 📅 2026-11-30 - Open source automated insulin delivery system for Android.
+* [Trio](https://github.com/nightscout/Trio) ⭐ 438 | 🐛 101 | 🌐 Swift | 📅 2026-12-01 - Automated insulin delivery system for iOS based on the OpenAPS algorithm.
 * [HealthLocker](https://github.com/healthlocker/healthlocker) ⭐ 72 | 🐛 182 | 🌐 Elixir | 📅 2018-06-22 - Elixir-based personal health record.
 * [Tidepool](https://github.com/tidepool-org) - Data platform to reduce the burden of Type 1 Diabetes.
 
@@ -238,21 +238,21 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 ### Research
 
 * [OHDSI ATLAS](https://github.com/OHDSI/Atlas) ⭐ 340 | 🐛 259 | 🌐 JavaScript | 📅 2026-09-16 - Web tool for observational research on OMOP CDM data.
-* [admiral](https://github.com/pharmaverse/admiral) ⭐ 328 | 🐛 16 | 🌐 R | 📅 2026-11-28 - R package from pharmaverse for creating ADaM clinical trial datasets.
+* [admiral](https://github.com/pharmaverse/admiral) ⭐ 328 | 🐛 15 | 🌐 R | 📅 2026-11-30 - R package from pharmaverse for creating ADaM clinical trial datasets.
 * [LibreClinica](https://github.com/reliatec-gmbh/LibreClinica) ⭐ 85 | 🐛 31 | 🌐 Java | 📅 2026-11-23 - Electronic data capture for clinical trials, community successor of OpenClinica.
 * [i2b2](https://www.i2b2.org) - Research data warehouse.
 * [LabKey Server](https://www.labkey.com/products-services/labkey-server/) - Platform for Translational Research.
 
 ### Integration
 
-* [OpenWearables](https://github.com/the-momentum/open-wearables) ⭐ 2,830 | 🐛 122 | 🌐 Python | 📅 2026-11-27 - Self-hosted platform to unify wearable health data through one AI-ready API.
+* [OpenWearables](https://github.com/the-momentum/open-wearables) ⭐ 2,835 | 🐛 124 | 🌐 Python | 📅 2026-11-30 - Self-hosted platform to unify wearable health data through one AI-ready API.
 * [NextGen Connect Integration Engine](https://github.com/nextgenhealthcare/connect) ⭐ 1,220 | 🐛 411 | 🌐 Java | 📅 2026-09-17 - The swiss army knife of healthcare integration.
 * [FHIR Converter](https://github.com/microsoft/FHIR-Converter) ⭐ 535 | 🐛 47 | 🌐 Liquid | 📅 2026-11-06 - an open source project that enables conversion of health data from legacy formats to FHIR.
-* [Open Integration Engine](https://github.com/OpenIntegrationEngine/engine) ⭐ 251 | 🐛 226 | 🌐 Java | 📅 2026-11-28 - Community open source fork of Mirth Connect.
+* [Open Integration Engine](https://github.com/OpenIntegrationEngine/engine) ⭐ 251 | 🐛 229 | 🌐 Java | 📅 2026-11-28 - Community open source fork of Mirth Connect.
 * [Google HCLS Data Harmonization](https://github.com/GoogleCloudPlatform/healthcare-data-harmonization) ⭐ 250 | 🐛 62 | 🌐 Java | 📅 2026-11-16 - an engine that converts data of one structure to another
-* [Open eHealth Integration Platform](https://github.com/oehf/ipf) ⭐ 194 | 🐛 10 | 🌐 Java | 📅 2026-11-28 - An extension of the Apache Camel routing and mediation engine
+* [Open eHealth Integration Platform](https://github.com/oehf/ipf) ⭐ 195 | 🐛 10 | 🌐 Java | 📅 2026-11-28 - An extension of the Apache Camel routing and mediation engine
 * [LinuxForHealth HL7v2-FHIR Converter](https://github.com/LinuxForHealth/hl7v2-fhir-converter) ⭐ 110 | 🐛 32 | 🌐 Java | 📅 2026-02-11 - Converts HL7 v2 messages to FHIR resources.
-* [mirthSync](https://github.com/SagaHealthcareIT/mirthsync) ⭐ 105 | 🐛 22 | 🌐 Clojure | 📅 2026-11-06 - CLI for putting Mirth Connect and Open Integration Engine configuration under version control.
+* [mirthSync](https://github.com/SagaHealthcareIT/mirthsync) ⭐ 105 | 🐛 17 | 🌐 Clojure | 📅 2026-11-30 - CLI for putting Mirth Connect and Open Integration Engine configuration under version control.
 * [OpenHIM](http://openhim.org/) - Health information mediator.
 * [Zato](https://zato.io/en/industry/healthcare/index.html) - A Python-based ESB and integration platform for healthcare interoperability, automation and orchestration.
 
@@ -264,13 +264,13 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Bioinformatics
 
-* [GATK](https://github.com/broadinstitute/gatk) ⭐ 2,015 | 🐛 1,503 | 🌐 Java | 📅 2026-11-29 - Broad Institute toolkit for variant discovery in high-throughput sequencing data.
-* [scikit-bio](https://github.com/scikit-bio/scikit-bio) ⭐ 1,267 | 🐛 302 | 🌐 Python | 📅 2026-11-22 - Python library for bioinformatics, providing tools for sequence analysis, microbiome studies, and statistical analysis of biological data.
-* [Hail](https://github.com/hail-is/hail) ⭐ 1,083 | 🐛 392 | 🌐 Python | 📅 2026-11-27 - Scalable genomic data analysis.
-* [cBioPortal](https://github.com/cBioPortal/cbioportal) ⭐ 1,070 | 🐛 371 | 🌐 Java | 📅 2026-11-26 - Platform for exploring and visualizing cancer genomics data.
+* [GATK](https://github.com/broadinstitute/gatk) ⭐ 2,015 | 🐛 1,503 | 🌐 Java | 📅 2026-12-01 - Broad Institute toolkit for variant discovery in high-throughput sequencing data.
+* [scikit-bio](https://github.com/scikit-bio/scikit-bio) ⭐ 1,267 | 🐛 308 | 🌐 Python | 📅 2026-11-30 - Python library for bioinformatics, providing tools for sequence analysis, microbiome studies, and statistical analysis of biological data.
+* [Hail](https://github.com/hail-is/hail) ⭐ 1,083 | 🐛 390 | 🌐 Python | 📅 2026-12-01 - Scalable genomic data analysis.
+* [cBioPortal](https://github.com/cBioPortal/cbioportal) ⭐ 1,070 | 🐛 372 | 🌐 Java | 📅 2026-11-26 - Platform for exploring and visualizing cancer genomics data.
 * [ADAM](https://github.com/bigdatagenomics/adam) ⭐ 1,060 | 🐛 43 | 🌐 Scala | 📅 2026-03-17 - Genomics analysis platform.
 * [Bcbio](https://github.com/bcbio/bcbio-nextgen) ⭐ 1,030 | 🐛 133 | 🌐 Python | 📅 2024-08-24 - Validated, scalable, community developed variant calling, RNA-seq and small RNA analysis.
-* [nf-core/sarek](https://github.com/nf-core/sarek) ⭐ 623 | 🐛 272 | 🌐 Nextflow | 📅 2026-11-23 - Pipeline to detect germline and somatic variants from sequencing data.
+* [nf-core/sarek](https://github.com/nf-core/sarek) ⭐ 623 | 🐛 275 | 🌐 Nextflow | 📅 2026-11-23 - Pipeline to detect germline and somatic variants from sequencing data.
 * [FlashDeconv](https://github.com/cafferychen777/flashdeconv) ⭐ 26 | 🐛 0 | 🌐 Python | 📅 2026-09-29 - High-performance spatial transcriptomics deconvolution for cell type mapping in tissue samples.
 * [Galaxy](https://galaxyproject.org/) - Open web-based platform for data intensive biomedical research.
 * [Wregex](https://ehubio.ehu.eus/wregex/) - Amino acid motif searching software with optional Position-Specific Scoring Matrix.
@@ -281,17 +281,17 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Data
 
-* [Synthea Patient Generator](https://github.com/synthetichealth/synthea) ⭐ 3,496 | 🐛 298 | 🌐 Java | 📅 2026-11-25 - Synthetic patient generator that models the medical history of synthetic patients.
+* [Synthea Patient Generator](https://github.com/synthetichealth/synthea) ⭐ 3,500 | 🐛 302 | 🌐 Java | 📅 2026-11-25 - Synthetic patient generator that models the medical history of synthetic patients.
 * [medspaCy](https://github.com/medspacy/medspacy) ⭐ 688 | 🐛 41 | 🌐 Jupyter Notebook | 📅 2026-06-04 - Library for clinical NLP with spaCy.
-* [Snowstorm](https://github.com/IHTSDO/snowstorm) ⭐ 402 | 🐛 129 | 🌐 Java | 📅 2026-11-27 - SNOMED International's SNOMED CT terminology server.
-* [DHIS2](https://github.com/dhis2/dhis2-core) ⭐ 362 | 🐛 158 | 🌐 Java | 📅 2026-11-28 - Health information management platform used by national health systems.
+* [Snowstorm](https://github.com/IHTSDO/snowstorm) ⭐ 402 | 🐛 129 | 🌐 Java | 📅 2026-11-30 - SNOMED International's SNOMED CT terminology server.
+* [DHIS2](https://github.com/dhis2/dhis2-core) ⭐ 362 | 🐛 164 | 🌐 Java | 📅 2026-12-01 - Health information management platform used by national health systems.
 * [Tuva](https://github.com/tuva-health/tuva-core) ⭐ 333 | 🐛 28 | 🌐 Python | 📅 2026-11-11 - Open source data model, data marts and data quality tests for claims and clinical data.
 * [Snow Owl](https://github.com/b2ihealthcare/snow-owl) ⚠️ Archived - Highly scalable, open source terminology server with revision-control capabilities and collaborative authoring platform features.
 * [OpenMRS FHIR Analytics](https://github.com/google/fhir-data-pipes) ⭐ 229 | 🐛 154 | 🌐 Jupyter Notebook | 📅 2026-11-17 - Pipeline tools for transforming OpenMRS data to FHIR-based analytics using Apache Beam.
-* [EDS\_NLP](https://github.com/aphp/edsnlp) ⭐ 168 | 🐛 31 | 🌐 Python | 📅 2026-11-29 - provides a set of spaCy components to extract information from clinical notes written in French
-* [Pathling](https://github.com/aehrc/pathling) ⭐ 143 | 🐛 198 | 🌐 Java | 📅 2026-11-29 - FHIR and clinical terminology analytics on Apache Spark.
+* [EDS\_NLP](https://github.com/aphp/edsnlp) ⭐ 168 | 🐛 32 | 🌐 Python | 📅 2026-12-01 - provides a set of spaCy components to extract information from clinical notes written in French
+* [Pathling](https://github.com/aehrc/pathling) ⭐ 143 | 🐛 204 | 🌐 Java | 📅 2026-12-01 - FHIR and clinical terminology analytics on Apache Spark.
 * [eds-scikit](https://github.com/aphp/eds-scikit) ⭐ 45 | 🐛 14 | 🌐 Python | 📅 2024-12-19 - a tool to assist data scientists working on the AP-HP's Clinical Data Warehouse. It is specifically targeted for OMOP-standardized data.
-* [Atlas BI Library](https://github.com/atlas-bi/Library) ⭐ 18 | 🐛 93 | 🌐 TSQL | 📅 2026-11-29 The unified report library.
+* [Atlas BI Library](https://github.com/atlas-bi/Library) ⭐ 18 | 🐛 79 | 🌐 TSQL | 📅 2026-12-01 The unified report library.
 * [Cedar](https://github.com/mitre/cedar) ⭐ 8 | 🐛 2 | 🌐 Ruby | 📅 2017-09-13 - Open source tool for testing the strength of Electronic Clinical Quality Measure.
 * [cTAKES](https://ctakes.apache.org/) - Natural Language Processing System for extraction of information from Electronic Medical Record clinical free-text.
 * [IHRIS](https://www.ihris.org/toolkit-new/) - Health Information System for management of human resources for health.
@@ -299,11 +299,11 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
 
-* [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) ⭐ 6,047 | 🐛 20 | 📅 2023-11-19 - Curated list of medical data for machine learning.
+* [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) ⭐ 6,048 | 🐛 20 | 📅 2023-11-19 - Curated list of medical data for machine learning.
 
 ### Design
 
-* [Health Icons](https://github.com/resolvetosavelives/healthicons) ⭐ 889 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-26 - A collection of open source icons for public health projects.
+* [Health Icons](https://github.com/resolvetosavelives/healthicons) ⭐ 890 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-26 - A collection of open source icons for public health projects.
 * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) ⭐ 97 | 🐛 1 | 🌐 HTML | 📅 2022-02-04 - Determinants of Health Visualization.
 
 ### EMPI
@@ -312,16 +312,16 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Machine learning
 
-* [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) ⭐ 9,087 | 🐛 20 | 🌐 Python | 📅 2026-11-25 - Self-configuring deep learning framework for biomedical image segmentation.
-* [MONAI](https://github.com/Project-MONAI/MONAI) ⭐ 8,879 | 🐛 565 | 🌐 Python | 📅 2026-11-27 - AI Toolkit for Healthcare Imaging.
-* [MedicalGPT](https://github.com/shibing624/MedicalGPT/blob/main/README_EN.md) ⭐ 5,905 | 🐛 6 | 🌐 Python | 📅 2026-09-15 - Training Your Own Medical GPT Model with ChatGPT Training Pipeline.
-* [OpenMed](https://github.com/maziyarpanahi/openmed) ⭐ 5,862 | 🐛 1,255 | 🌐 Python | 📅 2026-11-29 - Local clinical named-entity recognition and PHI de-identification models.
-* [TotalSegmentator](https://github.com/wasserth/TotalSegmentator) ⭐ 3,201 | 🐛 94 | 🌐 Python | 📅 2026-11-25 - Segmentation of more than 100 anatomical structures in CT and MR images.
+* [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) ⭐ 9,091 | 🐛 21 | 🌐 Python | 📅 2026-11-25 - Self-configuring deep learning framework for biomedical image segmentation.
+* [MONAI](https://github.com/Project-MONAI/MONAI) ⭐ 8,882 | 🐛 564 | 🌐 Python | 📅 2026-11-30 - AI Toolkit for Healthcare Imaging.
+* [MedicalGPT](https://github.com/shibing624/MedicalGPT/blob/main/README_EN.md) ⭐ 5,906 | 🐛 6 | 🌐 Python | 📅 2026-09-15 - Training Your Own Medical GPT Model with ChatGPT Training Pipeline.
+* [OpenMed](https://github.com/maziyarpanahi/openmed) ⭐ 5,868 | 🐛 1,270 | 🌐 Python | 📅 2026-11-30 - Local clinical named-entity recognition and PHI de-identification models.
+* [TotalSegmentator](https://github.com/wasserth/TotalSegmentator) ⭐ 3,203 | 🐛 93 | 🌐 Python | 📅 2026-11-25 - Segmentation of more than 100 anatomical structures in CT and MR images.
 * [TorchIO](https://github.com/TorchIO-project/torchio) ⭐ 2,460 | 🐛 80 | 🌐 Python | 📅 2026-11-13 - Medical image preprocessing and augmentation for deep learning.
-* [PyHealth](https://github.com/sunlabuiuc/PyHealth) ⭐ 1,712 | 🐛 157 | 🌐 Python | 📅 2026-11-29 - A Deep Learning Python Toolkit for Healthcare Application.
+* [PyHealth](https://github.com/sunlabuiuc/PyHealth) ⭐ 1,713 | 🐛 168 | 🌐 Python | 📅 2026-12-01 - A Deep Learning Python Toolkit for Healthcare Application.
 * [PathML](https://github.com/Dana-Farber-AIOS/PathML) ⭐ 469 | 🐛 52 | 🌐 Python | 📅 2026-08-14 - Python library for digital pathology image analysis, providing tools for preprocessing, model training, and analysis of histological slides.
 * [seismometer](https://github.com/epic-open-source/seismometer) ⭐ 274 | 🐛 49 | 🌐 Jupyter Notebook | 📅 2026-11-25 - Epic's framework for evaluating AI models in healthcare.
-* [Odyssey](https://github.com/VectorInstitute/odyssey) ⭐ 64 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - Interpretable foundation model of the patient clinical timeline for event forecasting and time-to-event prediction.
+* [Odyssey](https://github.com/VectorInstitute/odyssey) ⭐ 64 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - Interpretable foundation model of the patient clinical timeline for event forecasting and time-to-event prediction.
 
 ### Compliance
 
@@ -333,10 +333,10 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Logistics
 
-* [OpenBoxes](https://github.com/openboxes/openboxes) ⭐ 939 | 🐛 225 | 🌐 Groovy | 📅 2026-11-28 - an Open Source Inventory and Supply Chain Management System.
+* [OpenBoxes](https://github.com/openboxes/openboxes) ⭐ 938 | 🐛 220 | 🌐 Groovy | 📅 2026-11-30 - an Open Source Inventory and Supply Chain Management System.
 * [ID3C](https://github.com/seattleflu/id3c) ⭐ 22 | 🐛 11 | 🌐 PLpgSQL | 📅 2023-12-06 - Data logistics system enabling real-time genomic epidemiology.
 * [OpenLMIS](https://openlmis.org) - Open source, web-based, electronic logistics management information system (LMIS) software, purpose-built to manage health commodity supply chains.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
