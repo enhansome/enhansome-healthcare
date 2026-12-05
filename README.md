@@ -219,6 +219,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 * [Intervention Engine](https://github.com/intervention-engine/ie) ⭐ 35 | 🐛 2 | 🌐 Go | 📅 2017-09-28 - Provides a web-application for data-driven team huddles.
 * [RCPCH Digital Growth Charts](https://growth.rcpch.ac.uk) - Open source Digital Growth Charts platform with API, CLI, Python package, React chart components.
 * [Simple](https://github.com/simpledotorg/) - For clinicians to track patients with high blood pressure.
+* [Tai Chi Reset](https://taichi.silentdirectivellc.com/?utm_source=enhansome-healthcare&utm_medium=resource-directory) - A personalised 4-week gentle tai chi plan you follow in the browser, plus six free full-length guides (chair tai chi, balance after 60, a 5-minute shoulder reset) that need no signup. Paid plan is $4.99 for 14 days, then $19.99 every 4 weeks.
 
 ### PHR
 
